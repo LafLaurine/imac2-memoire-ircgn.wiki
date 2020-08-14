@@ -1,19 +1,25 @@
-# IRCGN app
+# IRCGN-head-compare application
 
-## Table of Contents
+## Table of contents
 
 <!--ts-->
-   * [gh-md-toc](#gh-md-toc)
-   * [Table of contents](#table-of-contents)
-   * [Installation](#installation)
-   * [Usage](#usage)
-      * [STDIN](#stdin)
-      * [Local files](#local-files)
-      * [Remote files](#remote-files)
-      * [Multiple files](#multiple-files)
-      * [Combo](#combo)
-      * [Auto insert and update TOC](#auto-insert-and-update-toc)
-      * [GitHub token](#github-token)
-   * [Tests](#tests)
-   * [Dependency](#dependency)
+   * [Build with](#build-with)
+   * [Getting Started](#getting-started)
+     * [Dependencies Installation](#dependencies-installation) 
+   * [Services](#services)
+     * [All services](#all-services)
+     * [Pipeline](#pipeline)
+   * [Usage](#usage-of-the-services)
+      * [Extract faces](#extract-faces)
+      * [Get faces feature](#get-faces-feature)
+        * [Lips opening](#lips-opening)
+        * [Euler angles](#euler-angles)
+        * [Expression](#expression)
+        * [Masks](#masks)
+      * [Transform all features to CSV](#transform-all-features-to-CSV)
+      * [Train neural network](#train-neural-network)
+      * [Generate image](#generate-image)
+   * [Development and source code](#development-and-source-code)
+      * [File structure](#file-structure)
+      * [To improve](#to-improve)
 <!--te-->
