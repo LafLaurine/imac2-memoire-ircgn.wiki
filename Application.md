@@ -59,3 +59,5 @@ Quick overview of all implemented services. Each services works on his own, so i
 Extract faces
 
 ### Pipeline
+
+![Pipeline scheme](https://ibb.co/njnXbJd)
