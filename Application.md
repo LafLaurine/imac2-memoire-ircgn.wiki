@@ -60,4 +60,4 @@ Extract faces
 
 ### Pipeline
 
-![Pipeline scheme](https://ibb.co/njnXbJd)
+![Pipeline scheme](https://i.ibb.co/yqYzXjv/Pipeline.jpg)
