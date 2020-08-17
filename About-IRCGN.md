@@ -1,6 +1,8 @@
 # What is IRCGN ?
 
-The Institut de Recherche Criminelle de la Gendarmerie Nationale (IRCGN) is a unit of the French National Gendarmerie, in charge of the scientific aspects of investigations, with the following missions :
+<img align="center" src="https://www.arnaudpelletier.com/wp-content/uploads/2018/09/1.png" alt="IRCGN" style="width:100px;"/> 
+
+The **Institut de Recherche Criminelle de la Gendarmerie Nationale (IRCGN)** is a unit of the French National Gendarmerie, in charge of the scientific aspects of investigations, with the following missions :
 
 * the analysis of samples taken in the field by specialized personnel: criminal identification technicians (CIT)
 * support and assistance to field units during complex investigations
