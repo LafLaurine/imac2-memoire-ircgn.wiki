@@ -38,25 +38,37 @@
 
 ### Dependencies installation
 
+Python 3.5+ or Python 2.7 
+
 #### Libraries
-Facealignment
-Face-expression-recognition
+[Face-alignment](https://github.com/1adrianb/face-alignment) written by Bulat Adrian and Tzimiropoulos Georgios
+
+`pip install face-alignment`
+
+[Face-expression-recognition](https://github.com/WuJie1010/Facial-Expression-Recognition.Pytorch) written by Jie Wu
+
+It doesn't need a specific installation except dependencies below (pytorch)
 
 #### Other dependencies
 opencv-python
 PIL
-torch
+pytorch (>=1.0)
 matplotlib
 numpy
 panda
-(optional but better with it) CUDA
+for optimal performance it is highly recommended to run the code using a CUDA enabled GPU.
 
 ## Services
 
 Quick overview of all implemented services. Each services works on his own, so if you only want to extract faces of an input video, you can.
 
 ### All services
-Extract faces
+
+**Extract faces** : extract faces from a video
+**Get faces feature** : get face orientation (Euler's angles), lips opening, expression and masks of each faces contained in a directory
+**Transform all features to CSV** : put these feature into a CSV for neural network training purpose
+**Train neural network** : train InfoGAN network
+**Generate image** : generate an image with given parameter
 
 ### Pipeline
 
