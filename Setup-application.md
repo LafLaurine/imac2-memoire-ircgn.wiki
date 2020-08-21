@@ -13,7 +13,7 @@
      * [Pipeline](#pipeline)
    * [Usage](#usage-of-the-services)
       * [Extract faces](#extract-faces)
-      * [Get faces feature](#get-faces-feature)
+      * [Get faces features](#get-faces-features)
         * [Lips opening](#lips-opening)
         * [Euler angles](#euler-angles)
         * [Expression](#expression)
@@ -187,7 +187,15 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Extract faces
 
-#### Get faces feature
+``` 
+python3 extraction.py --video video_path --subdirectory subdirectory_path --n_step number 
+```
+
+### Get faces features
+
+``` 
+python3 main.py --directory directory_path
+```
 
 #### Lips opening
 
@@ -199,6 +207,16 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Transform all features to CSV
 
+For each directory : 
+
+``` 
+python3 from_txt_to_csv.py --directory directory_path
+```
+
 ### Train decoder
+
+``` 
+python3 decoder.py
+```
 
 ### Generate image
