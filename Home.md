@@ -1,6 +1,6 @@
 ## Welcome to the imac2-memoire-ircgn wiki!
 
-You will find on the following pages instructions to build and use our project : IRCGN-head-compare. This school project is conducted by the [Institut de recherche criminelle de la gendarmerie nationale (IRCGN)](https://www.gendarmerie.interieur.gouv.fr/pjgn/IRCGN) and [Vincent Nozick](https://igm.univ-mlv.fr/~vnozick/)
+You will find on the following pages instructions to build and use our project : **IRCGN-head-compare**. This school project is conducted by the [Institut de recherche criminelle de la gendarmerie nationale (IRCGN)](https://www.gendarmerie.interieur.gouv.fr/pjgn/IRCGN) and [Vincent Nozick](https://igm.univ-mlv.fr/~vnozick/)
 
 | About IRCGN | Setup Guide |
 |----------------------------|---------------------------------|
