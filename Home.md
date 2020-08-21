@@ -16,3 +16,8 @@ Use issues on Github, we will answer it as quickly as possible.
 
 * Pierre Labendzki - [Github](https://github.com/pierrelabendzki)
 * Laurine Lafontaine - [Github](https://github.com/LafLaurine)
+
+### Acknowledgements
+
+* Vincent Nozick - [Website](http://www-igm.univ-mlv.fr/~vnozick/)
+* Marie-Charlotte Poilpré - (marie-charlotte.poilpre@gendarmerie.interieur.gouv.fr)
