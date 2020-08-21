@@ -19,7 +19,7 @@
         * [Expression](#expression)
         * [Masks](#masks)
       * [Transform all features to CSV](#transform-all-features-to-CSV)
-      * [Train neural network](#train-neural-network)
+      * [Train decoder](#train-decoder)
       * [Generate image](#generate-image)
    * [Development and source code](#development-and-source-code)
       * [File structure](#file-structure)
@@ -89,7 +89,7 @@ or
 pip install matplotlib
 ```
 
-#### Pandas
+#### Pandas
 ```
 pip install pandas
 ```
@@ -99,7 +99,7 @@ pip install pandas
 pip install pillow
 ```
 
-#### PyTorch 1.0 or higher
+#### PyTorch 1.0 or higher with CUDA (see CUDA installation below)
 
 Guided download link : [https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)
 
@@ -111,6 +111,18 @@ pip install torch==1.6.0+cu101 torchvision==0.7.0+cu101 -f https://download.pyto
 
 ``` 
 pip install torch==1.6.0+cpu torchvision==0.7.0+cpu -f https://download.pytorch.org/whl/torch_stable.html 
+```
+
+#### Tensorflow with CUDA
+
+``` 
+pip install tensorflow-gpu==1.15
+```
+
+#### Tensorflow without CUDA (see CUDA installation below)
+
+``` 
+pip install tensorflow==1.15
 ```
 
 For optimal performance it is highly recommended to run the code using a CUDA enabled GPU, which involved to install Cuda and CuDNN (you must have an NVIDIA graphics card).
@@ -143,11 +155,13 @@ Guided download link: [https://docs.nvidia.com/deeplearning/sdk/cudnn-install/in
 [Face-alignment](https://github.com/1adrianb/face-alignment) written by Bulat Adrian and Tzimiropoulos Georgios
 sudo apt install nvidia-cuda-toolkit gcc-6
 
-```pip install face-alignment```
+```
+pip install face-alignment
+```
 
 [Face-expression-recognition](https://github.com/WuJie1010/Facial-Expression-Recognition.Pytorch) written by Jie Wu
 
-It doesn't need a specific installation except dependencies below (pytorch)
+It doesn't need a specific installation except dependencies above (pytorch)
 
 ## Services
 
@@ -155,12 +169,36 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### All services
 
-**Extract faces** : extract faces from a video
+**Extract faces** : extract faces from a video 
+
 **Get faces feature** : get face orientation (Euler's angles), lips opening, expression and masks of each faces contained in a directory
+
 **Transform all features to CSV** : put these feature into a CSV for neural network training purpose
-**Train neural network** : train InfoGAN network
-**Generate image** : generate an image with given parameter
+
+**Train decoder** : train a neural network for our decoder
+
+**Generate image** : use the decoder to generate an image with given parameter
 
 ### Pipeline
 
 ![Pipeline scheme](https://i.ibb.co/f1twCQ2/Pipeline-eng-vers.jpg)
+
+## Usage of the services
+
+### Extract faces
+
+#### Get faces feature
+
+#### Lips opening
+
+#### Euler's angles
+
+#### Expression
+
+#### Masks
+
+### Transform all features to CSV
+
+### Train decoder
+
+### Generate image
