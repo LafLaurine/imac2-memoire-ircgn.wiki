@@ -187,23 +187,48 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Extract faces
 
+You need to go to the **src** directory and then to the **extraction** one
+
+```
+cd src/extraction 
+```
+
+The file we are interested in is extraction.py
+
 ``` 
 python3 extraction.py --video video_path --subdirectory subdirectory_path --n_step number 
 ```
 
+_video_path_ is the path to the video from which you want to extract faces
+_subdirectory_ is the path of the subdirectory from where you want to save extracted faces : they are put in the **extracted_faces** directory with your subdirectory given (for example if --subdirectory Laurine1, faces will be saved at extracted_faces/Laurine1)
+_n_step_ is a step you can set for extracting frames every n step * fps. If your video is 25fps and you put a step of 1, faces will be saved every 25 seconds. If you want to extract all frames, you can set it to 0.
+
 ### Get faces features
+
+Basically, you only need to run one file to get all features (src/main.py) and this script uses others one.
 
 ``` 
 python3 main.py --directory directory_path
 ```
 
+_directory_path_ is the path to the directory where your faces are saved (for example extracted_faces/Laurine1)
+
 #### Lips opening
+
+No need to run it in standalone mode because it is called in the main script.
 
 #### Euler's angles
 
+No need to run it in standalone mode because it is called in the main script.
+
 #### Expression
 
+No need to run it in standalone mode because it is called in the main script.
+
 #### Masks
+
+No need to run it in standalone mode because it is called in the main script.
+
 
 ### Transform all features to CSV
 
@@ -212,6 +237,8 @@ For each directory :
 ``` 
 python3 from_txt_to_csv.py --directory directory_path
 ```
+
+_directory_path_ is the path to the directory where your faces are saved (for example extracted_faces/Laurine1)
 
 ### Train decoder
 
