@@ -3,11 +3,11 @@
 ## Table of contents
 
 <!--ts-->
-   * [Build with](#build-with)
+   * [Built with](#built-with)
    * [Getting Started](#getting-started)
      * [Dependencies Installation](#dependencies-installation)
-       * [Libraries](#libraries)  
-       * [Other dependencies](#other-dependencies)  
+     * [CUDA](#CUDA)
+     * [Libraries](#libraries)  
    * [Services](#services)
      * [All services](#all-services)
      * [Pipeline](#pipeline)
@@ -36,27 +36,118 @@
 
 ## Getting started
 
+**Get the IRCGN-head-compare source code :**
+
+```bash
+git clone https://github.com/LafLaurine/imac2-memoire-ircgn
+```
+
 ### Dependencies installation
 
-Python 3.5+ or Python 2.7 
+#### Python 3.7 or higher
 
-#### Libraries
+```bash
+sudo apt-get install python3.7
+```
+
+#### Pip 
+
+```bash
+sudo apt-get install mesa-utils python3-pip build-essential
+```
+
+To install Python3.7 for windows you have to download it from the official website : [https://www.python.org/downloads/](https://www.python.org/downloads/windows/).
+Then, to configure it and use pip, refer to these [instructions](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation).
+
+#### Numpy 1.7 or higher
+
+```
+pip install numpy
+```
+
+#### OpenCV 3.0 or higher
+```
+sudo apt-get install python3-opencv
+```
+or
+```
+pip install opencv-python
+```
+
+And if you want to have some video codecs
+```
+pip install ffmpeg ffmpeg-python
+pip install gstreamer-player
+```
+
+#### Matplotlib
+```
+sudo apt-get install python3-matplotlib
+```
+or
+```
+pip install matplotlib
+```
+
+#### Pandas
+```
+pip install pandas
+```
+
+#### Pillow
+```
+pip install pillow
+```
+
+#### PyTorch 1.0 or higher
+
+Guided download link : [https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)
+
+``` 
+pip install torch==1.6.0+cu101 torchvision==0.7.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html 
+```
+
+#### PyTorch without CUDA
+
+``` 
+pip install torch==1.6.0+cpu torchvision==0.7.0+cpu -f https://download.pytorch.org/whl/torch_stable.html 
+```
+
+For optimal performance it is highly recommended to run the code using a CUDA enabled GPU, which involved to install Cuda and CuDNN (you must have an NVIDIA graphics card).
+
+#### CUDA 
+10.1 (Ubuntu 19.04)
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get install dkms build-essential
+sudo apt-get update
+sudo apt-get install nvidia-driver-450
+sudo ubuntu-drivers autoinstall
+
+_After the driver install go ahead and reboot_
+sudo shutdown -r Now
+
+_Install CUDA dependencies_
+sudo apt-get install freeglut3 freeglut3-dev libxi-dev libxmu-dev
+
+sudo apt install nvidia-cuda-toolkit
+nvcc --version
+```
+#### CUDA for all platforms
+Guided download link: [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
+
+#### cuDNN
+Guided download link: [https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html](https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html)
+
+### Libraries
 [Face-alignment](https://github.com/1adrianb/face-alignment) written by Bulat Adrian and Tzimiropoulos Georgios
+sudo apt install nvidia-cuda-toolkit gcc-6
 
-`pip install face-alignment`
+```pip install face-alignment```
 
 [Face-expression-recognition](https://github.com/WuJie1010/Facial-Expression-Recognition.Pytorch) written by Jie Wu
 
 It doesn't need a specific installation except dependencies below (pytorch)
-
-#### Other dependencies
-opencv-python
-PIL
-pytorch (>=1.0)
-matplotlib
-numpy
-panda
-for optimal performance it is highly recommended to run the code using a CUDA enabled GPU.
 
 ## Services
 
@@ -72,4 +163,4 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Pipeline
 
-![Pipeline scheme](https://i.ibb.co/yqYzXjv/Pipeline.jpg)
+![Pipeline scheme](https://i.ibb.co/f1twCQ2/Pipeline-eng-vers.jpg)
