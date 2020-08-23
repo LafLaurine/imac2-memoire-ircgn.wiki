@@ -177,7 +177,7 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Pipeline
 
-Download the PDF to view it: <a href="https://pdfhost.io/edit?doc=5fa3b44e-ff68-498a-ad92-5053d9435de7">Download PDF</a>.</p>
+<a href="https://pdfhost.io/v/HYjRkWkAY_Pipeline_eng_verspdf.pdf">Download PDF to view</a>.</p>
 
 ## Usage of the services
 
@@ -215,7 +215,7 @@ _directory_path_ is the path to the directory where your faces are saved (for ex
 
 #### Lips opening
 
-**src/get_distance_lips.py **
+**src/get_distance_lips.py**
 No need to run it in standalone mode because it is called in the main script.
 
 Computes the lips opening thanks to landmarks.
@@ -239,6 +239,7 @@ Get face expression with a degree of probability for each expression thanks to [
 **src/mask.py**
 No need to run it in standalone mode because it is called in the main script.
 
+Get masks of faces in order to remove background. We use these masks for training the decoder
 
 ### Transform all features to CSV
 
