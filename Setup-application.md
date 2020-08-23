@@ -177,7 +177,7 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Pipeline
 
-![Pipeline scheme](https://i.ibb.co/f1twCQ2/Pipeline-eng-vers.jpg)
+Download the PDF to view it: <a href="https://pdfhost.io/edit?doc=5fa3b44e-ff68-498a-ad92-5053d9435de7">Download PDF</a>.</p>
 
 ## Usage of the services
 
