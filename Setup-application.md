@@ -31,7 +31,7 @@
   * [Python](https://www.python.org/) - Python is a programming language that lets you work quickly and is great for deep learning
   * [Tensorflow](https://www.tensorflow.org) - TensorFlow is an open source machine learning tool developed by Google
   * [Keras](https://keras.io/) - Keras is an open-source neural-network library written in Python, it is capable of running on top of Tensorflow
-  * [OpenCV](https://keras.io/) - Keras is an open-source neural-network library written in Python, it is capable of running on top of Tensorflow
+  * [OpenCV](https://keras.io/) - OpenCV is a free graphics library, specialized in real-time image processing
   * [Doxygen](https://www.doxygen.nl/index.html) - Doxygen is a free licensed documentation generator capable of producing software documentation from the source code of a program
 
 ## Getting started
@@ -75,10 +75,6 @@ pip install opencv-python
 ```
 
 And if you want to have some video codecs
-```
-pip install ffmpeg ffmpeg-python
-pip install gstreamer-player
-```
 
 #### Matplotlib
 ```
@@ -171,11 +167,11 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 **Extract faces** : extract faces from a video 
 
-**Get faces feature** : get face orientation (Euler's angles), lips opening, expression and masks of each faces contained in a directory
+**Get faces feature** : get face orientation (Euler's angles), lips opening, expression, masks and bounding box center + width of each faces contained in a directory
 
-**Transform all features to CSV** : put these feature into a CSV for neural network training purpose
+**Transform all features to CSV** : put these feature into a CSV for neural network training purpose. A file called "all_data.csv" is then created containing all data of CSV that are in the directory **src/csv**
 
-**Train decoder** : train a neural network for our decoder
+**Train decoder** : train a convolutional decoder with our faces feature as input
 
 **Generate image** : use the decoder to generate an image with given parameter
 
@@ -205,7 +201,11 @@ _n_step_ is a step you can set for extracting frames every n step * fps. If your
 
 ### Get faces features
 
-Basically, you only need to run one file to get all features (src/main.py) and this script uses others one.
+Basically, you only need to run one file to get all features (**src/main.py**) and this script uses others one that get feature individually.
+
+```
+cd src 
+```
 
 ``` 
 python3 main.py --directory directory_path
@@ -215,18 +215,28 @@ _directory_path_ is the path to the directory where your faces are saved (for ex
 
 #### Lips opening
 
+**src/get_distance_lips.py **
 No need to run it in standalone mode because it is called in the main script.
+
+Computes the lips opening thanks to landmarks.
 
 #### Euler's angles
 
+**src/get_rotation_matrix.py**
 No need to run it in standalone mode because it is called in the main script.
+
+Compute theta, phi and psi : Euler's angles from rotation matrix that is calculated thanks to landmarks, least square and matrix transformation.
 
 #### Expression
 
+**lib/FacialExpressionRecognition/visualize.py**
 No need to run it in standalone mode because it is called in the main script.
+
+Get face expression with a degree of probability for each expression thanks to [https://github.com/WuJie1010/Facial-Expression-Recognition.Pytorch](Wu Jie Facial-Expression-Recognition lib)
 
 #### Masks
 
+**src/mask.py**
 No need to run it in standalone mode because it is called in the main script.
 
 
