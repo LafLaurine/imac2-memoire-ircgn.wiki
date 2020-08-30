@@ -179,7 +179,9 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ## Usage of the services
 
-**Pay attention when you give a path. It doesn't need to be absolute but relative. Example : --video test/laurine.mp4 **
+**Pay attention when you give a path. It doesn't need to be absolute but relative. Example : --video test/laurine.mp4 NOT C:\\Users\..**
+
+**Services need to be run in a specific order if you want the pipeline to work well. First, you need to extract faces. Then, you need to get faces features. After that you need to transform these features to a CSV file. Finally, you should be able to train the decoder and generate images**
 
 ### Extract faces
 
