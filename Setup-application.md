@@ -74,8 +74,6 @@ or
 pip install opencv-python
 ```
 
-And if you want to have some video codecs
-
 #### Matplotlib
 ```
 sudo apt-get install python3-matplotlib
@@ -177,9 +175,11 @@ Quick overview of all implemented services. Each services works on his own, so i
 
 ### Pipeline
 
-<a href="https://pdfhost.io/v/HYjRkWkAY_Pipeline_eng_verspdf.pdf">Download PDF to view</a>.</p>
+<a href="https://pdfhost.io/v/HYjRkWkAY_Pipeline_eng_verspdf.pdf">Download PDF to view</a></p>
 
 ## Usage of the services
+
+**Pay attention when you give a path. It doesn't need to be absolute but relative. Example : --video test/laurine.mp4 **
 
 ### Extract faces
 
@@ -195,7 +195,7 @@ The file we are interested in is extraction.py
 python3 extraction.py --video video_path --subdirectory subdirectory_path --n_step number 
 ```
 
-_video_path_ is the path to the video from which you want to extract faces
+_video_path_ is the path to the video from which you want to extract face, it needs to be at **src/extraction**
 _subdirectory_ is the path of the subdirectory from where you want to save extracted faces : they are put in the **extracted_faces** directory with your subdirectory given (for example if --subdirectory Laurine1, faces will be saved at extracted_faces/Laurine1)
 _n_step_ is a step you can set for extracting frames every n step * fps. If your video is 25fps and you put a step of 1, faces will be saved every 25 seconds. If you want to extract all frames, you can set it to 0.
 
