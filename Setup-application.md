@@ -21,9 +21,6 @@
       * [Transform all features to CSV](#transform-all-features-to-CSV)
       * [Train decoder](#train-decoder)
       * [Generate image](#generate-image)
-   * [Development and source code](#development-and-source-code)
-      * [File structure](#file-structure)
-      * [To improve](#to-improve)
 <!--te-->
 
  ## Built with
