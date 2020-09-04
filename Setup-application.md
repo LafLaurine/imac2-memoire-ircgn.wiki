@@ -93,6 +93,11 @@ pip install pandas
 pip install pillow
 ```
 
+#### Scikit-learn
+```
+pip install scikit-learn
+```
+
 #### PyTorch 1.0 or higher with CUDA (see CUDA installation below)
 
 Guided download link : [https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)
