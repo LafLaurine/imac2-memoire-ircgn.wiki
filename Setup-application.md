@@ -280,7 +280,7 @@ cd decoder
 python3 generate_image.py
 ```
 
-**In order to choose which vector to use, you need to change line 38 where there is : ** 
+**In order to choose which vector to use, you need to change line 38 where there is :**
 
 ``` 
 image = A[4].reshape((1,14))
