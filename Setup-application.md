@@ -255,10 +255,35 @@ python3 from_txt_to_csv.py --directory directory_path
 
 _directory_path_ is the path to the directory where your faces are saved (for example extracted_faces/Laurine1)
 
+When you're done with all your directories, you need to compute **combine_csv.py**
+
+
+``` 
+python3 combine_csv.py
+```
+
+It will merge all CSV stored in the directory csv into all_data.csv
+
+**Pay attention, all_data.csv is the one used for the training. You need to clean up the csv directory if you have unwanted csv files in it. **
+
 ### Train decoder
 
 ``` 
+cd decoder
 python3 decoder.py
 ```
 
 ### Generate image
+
+``` 
+cd decoder
+python3 generate_image.py
+```
+
+**In order to choose which vector to use, you need to change line 38 where there is : ** 
+
+``` 
+image = A[4].reshape((1,14))
+```
+
+**A[4] is the fourth data vector in the database**
