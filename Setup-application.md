@@ -264,7 +264,7 @@ python3 combine_csv.py
 
 It will merge all CSV stored in the directory csv into all_data.csv
 
-**Pay attention, all_data.csv is the one used for the training. You need to clean up the csv directory if you have unwanted csv files in it. **
+**Pay attention, all_data.csv is the one used for the training. You need to clean up the csv directory if you have unwanted csv files in it.**
 
 ### Train decoder
 
