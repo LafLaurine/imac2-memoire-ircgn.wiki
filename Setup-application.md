@@ -275,15 +275,12 @@ python3 decoder.py
 
 ### Generate image
 
-``` 
-cd decoder
-python3 generate_image.py
-```
+The image is generated directly when you launch **decoder.py**
 
-**In order to choose which vector to use, you need to change line 38 where there is :**
+**In order to choose which vector to use, you need to change line 115 where there is :**
 
 ``` 
-image = A[4].reshape((1,14))
+vector = A[4].reshape((1,14))
 ```
 
 **A[4] is the fourth data vector in the database**
